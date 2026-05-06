@@ -10,3 +10,7 @@
 ## 파일 사용 규칙
 
 - 실습에는 `README.md` 파일만 사용합니다.
+
+## 커밋 컨벤션
+
+커밋 메시지 작성 규칙은 [docs/COMMIT_CONVENTION.md](docs/COMMIT_CONVENTION.md)를 따릅니다.
